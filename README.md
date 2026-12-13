@@ -62,13 +62,13 @@ xq . ./nmap-*.xml
 > - The maximum runtime of a Lambda is 15min. The default timeout set by Lemma is 5min.
 > - Sequential invocations of the same Lambda, even with a delay of up to 15min in between them, will share the same execution environment and therefore the same source IP. However, parallel invocations will each have a different source IP.
 > - AWS Lambda only supports response streaming, not request streaming. This means that when `--stdin` is used, the remote command will only be executed after the entire stdin has been received.
-> - Tools that requires root or *CAP_NET_RAW* do not work on AWS Lambda.
+> - Tools that require root or *CAP_NET_RAW* do not work on AWS Lambda.
 
 ## Development
 
 Lemma is split into two components:
 
-- The command-line client running on your laptop ([lemma/main.py](./lemma/main.py))
+- The command-line client running on your laptop ([src/lemma/main.py](./src/lemma/main.py))
 - And the server running as Lambda ([lambda.go](./lambda.go))
 
 Start the Lambda component locally.

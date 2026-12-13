@@ -1,6 +1,6 @@
 [project]
 name = "lemma"
-version = "0.0.1"
+version = "0.0.2"
 description = ""
 readme = "README.md"
 requires-python = ">=3.13"
@@ -11,3 +11,7 @@ dependencies = [
 
 [project.scripts]
 lemma = "lemma.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
